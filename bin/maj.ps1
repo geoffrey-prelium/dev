@@ -1,0 +1,1 @@
+docker compose exec odoo odoo -c /etc/odoo/odoo.conf -d dev -u "$1" --stop-after-init

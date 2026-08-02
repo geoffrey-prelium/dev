@@ -1,0 +1,1 @@
+docker compose exec odoo odoo shell -c /etc/odoo/odoo.conf -d dev
